@@ -1,3 +1,5 @@
+
+
 # Deep Security Smart Check
 
 You can find the original code on: https://github.com/deep-security/smartcheck-scan-action
@@ -98,7 +100,7 @@ be given with `DSSC_IMAGE_NAME`.
 [creating a scan]:
   https://deep-security.github.io/smartcheck-docs/api/index.html#operation/createScan
 
-- **results-file | DSSC_RESULTS_FILE** - default: `scan-results.json`
+- **results-file | DSSC_RESULTS_FILE**
   - The path to write the scan results to. If not provided, the scan results
     will be written to stdout.
 - **findings-threshold | DSSC_FINDINGS_THRESHOLD**
